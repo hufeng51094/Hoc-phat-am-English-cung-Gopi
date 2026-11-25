@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Loci and Gopi learn English together</title>
+  <desc id="desc">A cheerful yellow chick and a fluffy puppy with a pink pig nose study English in a pastel garden.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff8e7"/><stop offset="1" stop-color="#ffe9ef"/></linearGradient>
+    <linearGradient id="fur" x2="0" y2="1"><stop stop-color="#ffd888"/><stop offset="1" stop-color="#f5a85d"/></linearGradient>
+    <linearGradient id="chick" x2="0" y2="1"><stop stop-color="#fff17b"/><stop offset="1" stop-color="#ffc83f"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#a56d75" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="1200" height="520" rx="42" fill="url(#sky)"/>
+  <circle cx="110" cy="100" r="34" fill="#fff" opacity=".72"/><circle cx="1090" cy="120" r="49" fill="#fff" opacity=".6"/>
+  <path d="M0 400 Q180 340 350 405 T700 395 T1200 390 V520 H0Z" fill="#e9f5d6"/>
+  <g fill="#fff" opacity=".9"><path d="m155 185 9 20 21 3-16 14 4 21-18-11-18 11 4-21-16-14 21-3z"/><path d="m1035 245 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z"/></g>
+  <g font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" filter="url(#shadow)">
+    <rect x="426" y="54" width="348" height="62" rx="31" fill="#fff" opacity=".92"/>
+    <text x="600" y="94" font-size="27" fill="#7950a1">LET'S LEARN &amp; PLAY!</text>
+  </g>
+  <!-- Loci, the little yellow chick -->
+  <g stroke="#8a4c35" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" filter="url(#shadow)">
+    <ellipse cx="440" cy="405" rx="113" ry="28" fill="#b9d695" stroke="none" opacity=".55"/>
+    <path d="M349 388 Q328 414 349 424 Q369 429 389 410 M478 410 Q497 429 520 422 Q536 413 513 388" fill="#ffca45"/>
+    <path d="M352 352 Q327 298 351 235 Q373 174 434 166 Q495 174 521 235 Q545 300 520 356 Q500 392 436 393 Q374 391 352 352Z" fill="url(#chick)"/>
+    <path d="M392 184 Q378 140 400 132 Q419 128 434 171 Q450 127 469 136 Q486 143 465 184Z" fill="#ffdf62"/>
+    <path d="M392 263 Q394 237 416 237 Q439 238 439 265 Q436 287 414 287 Q393 285 392 263Z" fill="#fff" stroke-width="5"/>
+    <path d="M463 263 Q465 237 487 237 Q510 238 510 265 Q507 287 485 287 Q464 285 463 263Z" fill="#fff" stroke-width="5"/>
+    <circle cx="418" cy="261" r="11" fill="#4b2938" stroke="none"/><circle cx="489" cy="261" r="11" fill="#4b2938" stroke="none"/>
+    <path d="M432 291 Q454 276 477 291 L456 315Z" fill="#ff9b37"/>
+    <path d="M359 307 Q325 323 343 344 Q365 352 382 327 M515 328 Q534 352 553 339 Q562 319 531 305" fill="#ffcf4d"/>
+    <path d="M389 339 Q440 373 490 339" fill="none" stroke="#b56a36" stroke-width="5"/>
+    <path d="M424 371 Q440 383 456 371" fill="none" stroke="#ed8a38" stroke-width="7"/>
+  </g>
+  <!-- Gopi, the fluffy pup with a pink pig nose -->
+  <g stroke="#754b3a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" filter="url(#shadow)">
+    <ellipse cx="765" cy="405" rx="140" ry="28" fill="#b9d695" stroke="none" opacity=".55"/>
+    <path d="M676 385 Q660 410 680 422 Q707 430 724 400 M810 400 Q830 430 855 421 Q876 409 852 384" fill="#fff0dc"/>
+    <path d="M660 230 Q624 201 635 161 Q645 125 683 153 Q708 171 711 204 M818 204 Q825 167 850 151 Q887 127 898 165 Q909 204 871 232" fill="#f2b66f"/>
+    <path d="M662 219 Q684 173 766 171 Q847 174 870 222 Q896 283 866 345 Q837 395 765 394 Q693 392 664 346 Q635 286 662 219Z" fill="url(#fur)"/>
+    <path d="M677 300 Q690 279 712 287 Q728 292 741 308 Q765 327 790 308 Q807 290 826 287 Q850 279 863 301 Q850 346 814 358 Q765 375 718 358 Q686 346 677 300Z" fill="#fff3e5"/>
+    <path d="M690 250 Q693 226 715 226 Q739 228 739 253 Q736 275 714 275 Q692 273 690 250Z" fill="#fff" stroke-width="5"/>
+    <path d="M791 250 Q794 226 816 226 Q840 228 840 253 Q837 275 815 275 Q793 273 791 250Z" fill="#fff" stroke-width="5"/>
+    <circle cx="716" cy="251" r="11" fill="#39252a" stroke="none"/><circle cx="817" cy="251" r="11" fill="#39252a" stroke="none"/>
+    <ellipse cx="766" cy="302" rx="43" ry="31" fill="#ff9fa4"/>
+    <ellipse cx="751" cy="301" rx="6" ry="10" fill="#a84e55" stroke="none"/><ellipse cx="781" cy="301" rx="6" ry="10" fill="#a84e55" stroke="none"/>
+    <path d="M737 340 Q766 354 795 340" fill="none" stroke="#8f4b43" stroke-width="5"/>
+    <path d="M709 382 Q766 405 823 382 L816 412 Q765 431 716 412Z" fill="#f28e9d"/>
+    <path d="M751 397 L766 410 L781 397" fill="none" stroke="#fff1dc" stroke-width="5"/>
+  </g>
+  <!-- little speech bubbles -->
+  <g font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <rect x="178" y="266" width="160" height="64" rx="25" fill="#fff" stroke="#f3bb64" stroke-width="4"/>
+    <path d="m293 326 18 18 3-23" fill="#fff" stroke="#f3bb64" stroke-width="4" stroke-linejoin="round"/>
+    <text x="258" y="307" font-size="24" fill="#df8c33">Hello!</text>
+    <rect x="923" y="278" width="190" height="64" rx="25" fill="#fff" stroke="#e9a1bd" stroke-width="4"/>
+    <path d="m953 339-17 18-3-24" fill="#fff" stroke="#e9a1bd" stroke-width="4" stroke-linejoin="round"/>
+    <text x="1018" y="319" font-size="24" fill="#c66591">Great job!</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="440" y="477" font-size="24" fill="#ad7a2c">LOCI</text>
+    <text x="765" y="477" font-size="24" fill="#b36c72">GOPI</text>
+  </g>
+</svg>
