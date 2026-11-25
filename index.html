@@ -4,8 +4,29 @@
   <meta charset="UTF-8">
   <title>🐷💖LUYỆN PHÁT ÂM TỪ VỰNG CÙNG GOPI🐱💖</title>
   <style>
-    body { font-family: Arial, sans-serif; background: #f0f4ff; margin: 20px; color: #333; }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #edf4ff 0%, #fff5f7 55%, #fff9df 100%);
+      margin: 20px;
+      color: #333;
+    }
     h2 { color: #4a6cf7; text-align:center; }
+    .theme-banner {
+      max-width: 1200px;
+      margin: 0 auto 20px;
+      overflow: hidden;
+      border: 3px solid #fff;
+      border-radius: 24px;
+      background: rgba(255,255,255,.9);
+      box-shadow: 0 10px 28px rgba(117,97,157,.16);
+    }
+    .theme-banner img {
+      display: block;
+      width: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      object-position: center;
+    }
     .search-box { width: 70%; margin: 0 auto; background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 30px; }
     textarea { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ccc; font-size: 16px; }
     button { background: #4a6cf7; color: white; border: none; padding: 8px 15px; border-radius: 6px; cursor: pointer; margin-top:10px; }
@@ -14,49 +35,51 @@
     .ipa { font-weight:600; color:#222; font-size: 20px; margin: 10px 0; }
     .translation { color:#4a6cf7; font-style:italic; margin: 10px 0; font-size: 16px; }
     .meaning { color: #666; margin: 10px 0; }
-    
-    /* Bố cục bảng song song */
+
     .tables-container { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
     .table-wrapper { flex: 1; min-width: 45%; }
-    
+
     table { border-collapse: collapse; width: 100%; font-size: 14px; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
     th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
     th { background: #4a6cf7; color: white; font-weight: bold; }
     tr:nth-child(even) { background: #f9f9f9; }
-    
-    .sound-btn { 
-      background: none; 
-      border: none; 
-      font-size: 20px; 
-      cursor: pointer; 
-      transition: transform 0.2s, color 0.2s; 
+
+    .sound-btn {
+      background: none;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+      transition: transform 0.2s, color 0.2s;
       padding: 5px;
       color: #4a6cf7;
     }
-    .sound-btn:hover { 
-      transform: scale(1.4); 
-      color: #ff6b9d;
-    }
-    .sound-btn:active {
-      transform: scale(0.95);
-    }
-    
+    .sound-btn:hover { transform: scale(1.4); color: #ff6b9d; }
+    .sound-btn:active { transform: scale(0.95); }
     .loading { color: #4a6cf7; font-style: italic; }
+
+    @media (max-width: 760px) {
+      body { margin: 10px; }
+      .theme-banner { border-radius: 16px; }
+      .theme-banner img { max-height: 260px; }
+      .search-box { width: 100%; }
+      .table-wrapper { min-width: 100%; }
+    }
   </style>
 </head>
 <body>
+  <div class="theme-banner" aria-label="Chủ đề Loci và Gopi">
+    <img src="assets/loci-gopi-theme.svg" alt="Loci gà vàng và Gopi chú chó có mũi heo hồng cùng học tiếng Anh">
+  </div>
+
   <h2>🐷💖LUYỆN PHÁT ÂM TỪ VỰNG CÙNG GOPI🐱💖</h2>
 
-  <!-- Khung nhập + kết quả -->
   <div class="search-box">
     <textarea id="textInput" rows="3" placeholder="Nhập từ hoặc câu tiếng Anh..."></textarea>
     <button onclick="processInput()">Phát âm</button>
     <div id="result"></div>
   </div>
 
-  <!-- Bảng song song -->
   <div class="tables-container">
-    <!-- Bảng nguyên âm -->
     <div class="table-wrapper">
       <table>
         <tr><th colspan="5">🔤 Nguyên âm (Vowels)</th></tr>
@@ -72,7 +95,6 @@
       </table>
     </div>
 
-    <!-- Bảng phụ âm -->
     <div class="table-wrapper">
       <table>
         <tr><th colspan="5">🗣️ Phụ âm (Consonants)</th></tr>
@@ -97,7 +119,7 @@
         event.preventDefault();
         event.stopPropagation();
       }
-      
+
       if ('speechSynthesis' in window) {
         speechSynthesis.cancel();
         setTimeout(function() {
@@ -114,7 +136,7 @@
     async function processInput() {
       const text = document.getElementById('textInput').value.trim();
       const resultDiv = document.getElementById('result');
-      
+
       if (!text) {
         resultDiv.innerHTML = '<div style="color: red;">Vui lòng nhập từ hoặc câu!</div>';
         return;
@@ -130,13 +152,11 @@
       try {
         const ipaResponse = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${text.toLowerCase()}`);
         const ipaData = await ipaResponse.json();
-        
+
         if (ipaData[0]) {
           if (ipaData[0].phonetics && ipaData[0].phonetics.length > 0) {
             const phonetic = ipaData[0].phonetics.find(p => p.text);
-            if (phonetic) {
-              ipaText = phonetic.text;
-            }
+            if (phonetic) ipaText = phonetic.text;
           }
 
           if (ipaData[0].meanings && ipaData[0].meanings.length > 0) {
@@ -153,7 +173,7 @@
       try {
         const translateResponse = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en|vi`);
         const translateData = await translateResponse.json();
-        
+
         if (translateData.responseData && translateData.responseData.translatedText) {
           translationText = translateData.responseData.translatedText;
         }
@@ -162,18 +182,10 @@
       }
 
       let resultHTML = `<p><strong>📝 Từ/Câu:</strong> ${text}</p>`;
-      
-      if (ipaText) {
-        resultHTML += `<p class="ipa">📣 Phiên âm: ${ipaText}</p>`;
-      }
-      
-      if (translationText) {
-        resultHTML += `<p class="translation">🇻🇳 Dịch: ${translationText}</p>`;
-      }
-      
-      if (meaningText) {
-        resultHTML += `<p class="meaning">💡 Định nghĩa: ${meaningText}</p>`;
-      }
+
+      if (ipaText) resultHTML += `<p class="ipa">📣 Phiên âm: ${ipaText}</p>`;
+      if (translationText) resultHTML += `<p class="translation">🇻🇳 Dịch: ${translationText}</p>`;
+      if (meaningText) resultHTML += `<p class="meaning">💡 Định nghĩa: ${meaningText}</p>`;
 
       if (!ipaText && !translationText && !meaningText) {
         resultHTML += `<p style="color: #999;">Không tìm thấy thông tin. Vui lòng thử từ khác.</p>`;
@@ -183,9 +195,7 @@
     }
 
     document.getElementById('textInput').addEventListener('keypress', function(event) {
-      if (event.key === 'Enter') {
-        processInput();
-      }
+      if (event.key === 'Enter') processInput();
     });
   </script>
 </body>
