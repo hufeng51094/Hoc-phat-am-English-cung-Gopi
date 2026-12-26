@@ -98,7 +98,7 @@
   <svg class="corner-sticker corner-sticker--gopi" viewBox="0 0 150 150" role="img" aria-label="Gopi, chú chó con có mũi heo hồng">
     <g stroke="#754b3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
       <path d="M34 52 Q12 34 22 16 Q32 3 51 30 L56 45 M95 45 Q100 28 120 15 Q138 7 140 28 Q142 44 117 58" fill="#f2b66f"/>
-      <path d="M29 66 Q36 39 75 38 Q115 39 122 67 L119 107 Q110 135 75 136 Z" fill="#ffc77e"/>
+      <path d="M29 66 Q36 39 75 38 Q115 39 122 67 L119 107 Q110 135 75 136 Q39 134 30 107Z" fill="#ffc77e"/>
       <path d="M40 104 Q52 96 65 108 Q75 117 85 108 Q99 96 110 104 Q105 128 75 130 Q47 128 40 104Z" fill="#fff1df"/>
       <path d="M43 76 Q44 62 56 62 Q69 63 68 78 Q66 89 55 89 Q44 88 43 76Z" fill="#fff" stroke-width="3"/>
       <path d="M82 76 Q83 62 95 62 Q108 63 107 78 Q105 89 94 89 Q83 88 82 76Z" fill="#fff" stroke-width="3"/>
@@ -167,7 +167,7 @@
     let speechRate = 1;
 
     function setSpeechRate(event, rate) {
-      event.prevent.preventDefault();
+      event.preventDefault();
       speechRate = rate;
 
       document.querySelectorAll('.speed-btn').forEach(function(button) {
